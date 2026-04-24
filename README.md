@@ -10,7 +10,7 @@
 
 ## 🧠 About Me
 
-* 🎓 Engineering Student (
+* 🎓 Engineering Student 
 * 💻 Focused on **Full Stack Development (Java + React)**
 * ⚙️ Strong in **Backend (Spring Boot, REST APIs)**
 * 📈 Improving **DSA for placements**
